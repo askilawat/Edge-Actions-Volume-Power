@@ -13,7 +13,7 @@
 
 ## Screenshots
 
-| Screen 1 | Screen 2 | Screen 3 | Screen 4 | Screen 5 |
+| Replace keys | Control Volume | Lock Screen | Power Menu | Easy Setup |
 | :---: | :---: | :---: | :---: | :---: |
 | <img src="assets/screenshots/01.webp" width="160" alt="Edge Actions Screenshot 1" /> | <img src="assets/screenshots/02.webp" width="160" alt="Edge Actions Screenshot 2" /> | <img src="assets/screenshots/03.webp" width="160" alt="Edge Actions Screenshot 3" /> | <img src="assets/screenshots/04.webp" width="160" alt="Edge Actions Screenshot 4" /> | <img src="assets/screenshots/05.webp" width="160" alt="Edge Actions Screenshot 5" /> |
 
