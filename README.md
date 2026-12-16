@@ -1,11 +1,8 @@
-# Edge-Actions-Volume-Power
-
 # Edge Actions
 
 **Control your Android volume, lock screen, and power menu with simple edge swipes and taps—no physical buttons or root required.**
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Edge_Actions-00E5FF?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.atitkilawat.edgeactions)
-
 ---
 
 ## The Story Behind Edge Actions
