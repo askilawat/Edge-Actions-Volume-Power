@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" alt="Edge Actions Icon" width="110" />
+  <img src="assets/icon.webp" alt="Edge Actions Icon" width="110" />
   <h1>Edge Actions</h1>
   <p><strong>Control your Android volume, lock screen, and power menu with simple edge swipes and taps—no physical buttons or root required.</strong></p>
   <p>
@@ -9,19 +9,13 @@
   </p>
 </div>
 
-<p align="center">
-  <img src="assets/feature-graphic.png" alt="Edge Actions Feature Graphic" width="100%" />
-</p>
-
 ---
 
 ## Screenshots
 
-| Home & Status | Guided Setup | Edge & Gesture Controls |
-| :---: | :---: | :---: |
-| <img src="assets/screenshots/01.png" width="240" alt="Home screen" /> | <img src="assets/screenshots/02.png" width="240" alt="Guided setup" /> | <img src="assets/screenshots/03.png" width="240" alt="Gesture controls" /> | <img src="assets/screenshots/04.png" width="240" alt="Guided setup" />
-
-*(Add or remove columns/images to match the exact filenames in `assets/screenshots/`.)*
+| Screen 1 | Screen 2 | Screen 3 | Screen 4 | Screen 5 |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="assets/screenshots/01.webp" width="160" alt="Edge Actions Screenshot 1" /> | <img src="assets/screenshots/02.webp" width="160" alt="Edge Actions Screenshot 2" /> | <img src="assets/screenshots/03.webp" width="160" alt="Edge Actions Screenshot 3" /> | <img src="assets/screenshots/04.webp" width="160" alt="Edge Actions Screenshot 4" /> | <img src="assets/screenshots/05.webp" width="160" alt="Edge Actions Screenshot 5" /> |
 
 ---
 
