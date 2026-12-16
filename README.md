@@ -1,8 +1,28 @@
-# Edge Actions
+<div align="center">
+  <img src="assets/icon.png" alt="Edge Actions Icon" width="110" />
+  <h1>Edge Actions</h1>
+  <p><strong>Control your Android volume, lock screen, and power menu with simple edge swipes and taps—no physical buttons or root required.</strong></p>
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.atitkilawat.edgeactions">
+      <img src="https://img.shields.io/badge/Google_Play-Edge_Actions-00E5FF?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+    </a>
+  </p>
+</div>
 
-**Control your Android volume, lock screen, and power menu with simple edge swipes and taps—no physical buttons or root required.**
+<p align="center">
+  <img src="assets/feature-graphic.png" alt="Edge Actions Feature Graphic" width="100%" />
+</p>
 
-[![Get it on Google Play](https://img.shields.io/badge/Google_Play-Edge_Actions-00E5FF?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.atitkilawat.edgeactions)
+---
+
+## Screenshots
+
+| Home & Status | Guided Setup | Edge & Gesture Controls |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/01.png" width="240" alt="Home screen" /> | <img src="assets/screenshots/02.png" width="240" alt="Guided setup" /> | <img src="assets/screenshots/03.png" width="240" alt="Gesture controls" /> | <img src="assets/screenshots/04.png" width="240" alt="Guided setup" />
+
+*(Add or remove columns/images to match the exact filenames in `assets/screenshots/`.)*
+
 ---
 
 ## The Story Behind Edge Actions
